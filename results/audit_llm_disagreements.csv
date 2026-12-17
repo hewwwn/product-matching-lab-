@@ -1,0 +1,50 @@
+field,id,verdict,reason
+brand,2,model_error,brand at title start missed
+brand,163,label_variant,cp technologies is the full form of the label cp tech
+brand,298,ambiguous,'&' removed during dataset cleaning so 'at t' is not recoverable
+brand,549,model_error,brand at title start missed
+brand,602,label_missing,label empty; elmer's is the brand
+brand,721,model_error,product line 'paramount' appended to brand
+brand,1093,model_error,product line 'clean step' partly appended to brand
+brand,1150,ambiguous,sub-brand webster's vs label franklin
+brand,1462,label_missing,label empty; mmf industries is the brand
+brand,1699,label_missing,label empty; pendaflex is the brand
+brand,1705,label_missing,label empty; marware is the brand
+brand,1849,label_variant,solo cup company vs label solo
+brand,1955,label_missing,label empty; post-it is the brand
+brand,1958,label_missing,label empty; mmf industries is the brand
+brand,2291,label_error,title says westinghouse; label says vizio
+brand,2367,label_variant,tandberg data vs label tandberg
+brand,2478,model_error,returned 'mace' instead of 'mace security'
+brand,2502,label_variant,svat vs label svat electronics
+brand,2519,label_variant,buffalo vs label buffalo technology
+model,95,label_variant,label includes brand prefix 'hp'
+model,167,label_variant,label adds colour suffix '/blk'
+model,248,model_error,product name 'lachesis' taken as model number
+model,382,label_missing,label empty; ex-zs5 is the model number
+model,417,model_error,product line 'da-plex' taken as model number
+model,429,model_error,product line 'studio edition ii' taken as model number
+model,549,label_variant,title has 30r5149; label is reseller sku peibm30r5149
+model,669,model_error,product name 'tactic3d alpha' taken as model number
+model,683,ambiguous,coolpix s70 vs label 's70 brown'
+model,997,ambiguous,ivisa 50 vs label 'ivisa 50 light'
+model,1056,label_variant,gl2030 is the model; label is a part number
+model,1086,model_error,compatible device fpz-600 taken as model number
+model,1158,label_variant,m1300 is the model; label is a catalog number
+model,1187,label_variant,label adds bundle suffix '/bbdl'
+model,1251,model_error,gpu chip name taken as card model number
+model,1355,model_error,product name 'vortex plus' taken as model number
+model,1486,model_error,missed 'pci1394 4'
+model,1742,model_error,vehicle year range taken as model number
+model,2040,model_error,size '1617' taken as model number
+model,2084,ambiguous,'3110' is part of product name hd 3110; label is part number
+model,2091,model_error,missed 'fptm'
+model,2149,label_variant,m552 is the model; label adds colour 'pink'
+model,2183,label_error,title says c8560a; label says c8563a
+model,2274,model_error,missed 'tc20'
+model,2361,model_error,product line 'da-glas' taken as model number
+model,2367,model_error,appended 'slr100' to model number
+model,2395,label_variant,label adds colour code 'be'
+model,2427,model_error,gpu chip name taken as card model number
+model,2469,model_error,product series '500 series' taken as model number
+model,2504,model_error,product line 'da-glas deluxe' taken as model number
