@@ -27,6 +27,12 @@
   "recall": 0.855,
   "f1": 0.902
  },
+ "logreg_all_13": {
+  "threshold": 0.44,
+  "precision": 0.936,
+  "recall": 0.839,
+  "f1": 0.885
+ },
  "llm_all_pairs": {
   "precision": 0.84,
   "recall": 0.813,

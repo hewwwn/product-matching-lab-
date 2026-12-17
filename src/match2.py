@@ -27,6 +27,11 @@ for k, c in groups.items():
     _, pt, t = fit(c); out["ablation_test_f1"][k] = m(yte, pt >= t)
 pva, pte, t = fit(allc)
 out["gb_all"] = dict(threshold=round(float(t), 2), **m(yte, pte >= t))
+from sklearn.linear_model import LogisticRegression
+_lr = LogisticRegression(max_iter=3000).fit(Xtr, ytr)
+_pv, _pt = _lr.predict_proba(Xva)[:, 1], _lr.predict_proba(Xte)[:, 1]
+_t = max(np.linspace(.05, .95, 91), key=lambda t: m(yva, _pv >= t)["f1"])
+out["logreg_all_13"] = dict(threshold=round(float(_t), 2), **m(yte, _pt >= _t))
 llm_all = np.array([ml.verdict(ml.ask(A, B, p)) for p in Pte])  # cached
 out["llm_all_pairs"] = m(yte, llm_all)
 # selective: confident GB decisions are automatic, uncertain band goes to LLM
