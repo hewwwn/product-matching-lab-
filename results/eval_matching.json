@@ -128,13 +128,25 @@
    "test_labeled_nonmatch": 8,
    "train_valid_labeled_match": 298,
    "train_valid_labeled_nonmatch": 10,
-   "unlabeled": 0
+   "unlabeled": 218
   },
-  "note": "unlabeled predictions are not counted as errors; a random sample is judged by hand in results/e2e_unlabeled_sample.csv"
+  "note": "unlabeled predictions are not counted as errors; a random sample of 40 is judged by hand in results/e2e_unlabeled_verdicts.csv",
+  "unlabeled_sample_judged": {
+   "n": 40,
+   "same": 9,
+   "different": 30,
+   "unsure": 1,
+   "precision_on_labeled_predictions": 0.963,
+   "estimated_overall_precision": [
+    0.733,
+    0.74
+   ],
+   "note": "estimate = labeled correct + unlabeled * (sample same rate); range counts 'unsure' as different / same; n=40, no confidence interval"
+  }
  },
  "timing": {
-  "feature_ms_per_1k_pairs": 61.1,
-  "classifier_ms_per_1k_pairs": 4.9,
+  "feature_ms_per_1k_pairs": 58.2,
+  "classifier_ms_per_1k_pairs": 3.8,
   "embedding_s_per_1k_titles_cpu": 42.9,
   "note": "4 vCPU container, BGE-m3 on CPU; embedding time from results/embed.log"
  },

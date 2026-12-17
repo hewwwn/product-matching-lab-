@@ -57,7 +57,7 @@ unl = []
 for l, r in pred:
     if (l, r) in labels:
         s, y = labels[(l, r)]; key = ("test" if s == "test" else "train_valid") + ("_labeled_match" if y else "_labeled_nonmatch"); cat[key] += 1
-    else: unl.append((l, r))
+    else: unl.append((l, r)); cat["unlabeled"] += 1
 test_pos = [(l, r) for l, r, y in Pte if y]; predset = set(pred); candset = set(cand)
 random.seed(0); sample = random.sample(unl, min(40, len(unl)))
 with open("results/e2e_unlabeled_sample.csv", "w") as f:
@@ -70,7 +70,19 @@ out["end_to_end"] = dict(walmart_records=len(Lte), candidates_per_record=K, cand
     known_test_matches=len(test_pos), known_test_matches_in_candidates=sum(p in candset for p in test_pos),
     known_test_matches_found=sum(p in predset for p in test_pos),
     known_match_recall=round(sum(p in predset for p in test_pos) / len(test_pos), 3), predicted_by_label=cat,
-    note="unlabeled predictions are not counted as errors; a random sample is judged by hand in results/e2e_unlabeled_sample.csv")
+    note="unlabeled predictions are not counted as errors; a random sample of 40 is judged by hand in results/e2e_unlabeled_verdicts.csv")
+import csv, os
+vf = "results/e2e_unlabeled_verdicts.csv"
+if os.path.exists(vf):
+    V = {(int(r["walmart_id"]), int(r["amazon_id"])): r["verdict"] for r in csv.DictReader(open(vf, encoding="utf-8"))}
+    assert set(V) == set(sample), "verdict file does not match the sampled pairs"
+    vc = {k: sum(v == k for v in V.values()) for k in ("same", "different", "unsure")}
+    lab_ok = cat["test_labeled_match"] + cat["train_valid_labeled_match"]
+    est = lambda same: round((lab_ok + cat["unlabeled"] * same / len(V)) / len(pred), 3)
+    out["end_to_end"]["unlabeled_sample_judged"] = dict(n=len(V), **vc,
+        precision_on_labeled_predictions=round(lab_ok / (len(pred) - cat["unlabeled"]), 3),
+        estimated_overall_precision=[est(vc["same"]), est(vc["same"] + vc["unsure"])],
+        note="estimate = labeled correct + unlabeled * (sample same rate); range counts 'unsure' as different / same; n=40, no confidence interval")
 out["timing"] = dict(feature_ms_per_1k_pairs=round(t_feat / len(cand) * 1e6, 1), classifier_ms_per_1k_pairs=round(t_pred / len(cand) * 1e6, 1),
     embedding_s_per_1k_titles_cpu=round(948.0 / 22074 * 1000, 1), note="4 vCPU container, BGE-m3 on CPU; embedding time from results/embed.log")
 
