@@ -4,7 +4,7 @@ walmart_id,amazon_id,verdict,reason
 2276,4705,different,LNE1001 IP 카메라 vs LW1002W CCTV
 1304,10097,different,팀·기기 모두 다른 케이스
 140,11758,different,RP-HX40-G 헤드폰 vs RP-HJE280 이어폰
-769,10439,same,B116C-013B ProUltra 4m HDMI
+769,10439,same,B116C-013B ProUltra 4m(13ft) HDMI · 길이·제품 라인·기본 번호 일치 · 접미사 -40 의미는 미확인
 1674,8485,different,파일 박스 vs 노트북 카트
 1637,16661,different,전동 1670 vs 수동 1031
 1286,10227,different,서랍 받침대 vs 브리지
@@ -22,7 +22,7 @@ walmart_id,amazon_id,verdict,reason
 184,10473,different,팀·기기 모두 다른 케이스
 1928,13789,same,KF-251-BK
 749,15430,same,STP-FSA
-1718,12856,same,ESP 3250
+1718,12856,unsure,같은 ESP 3250 모델이지만 Walmart 쪽 value bundle 구성품을 확인할 수 없음 · 모델은 같고 판매 상품 일치는 불확실
 2250,20224,different,12개 검정 vs 35074 4색
 1870,4691,different,K72366US vs K72334US
 375,5041,same,NA15005

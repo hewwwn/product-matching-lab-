@@ -133,20 +133,20 @@
   "note": "unlabeled predictions are not counted as errors; a random sample of 40 is judged by hand in results/e2e_unlabeled_verdicts.csv",
   "unlabeled_sample_judged": {
    "n": 40,
-   "same": 9,
+   "same": 8,
    "different": 30,
-   "unsure": 1,
+   "unsure": 2,
    "precision_on_labeled_predictions": 0.963,
    "estimated_overall_precision": [
-    0.733,
+    0.725,
     0.74
    ],
    "note": "estimate = labeled correct + unlabeled * (sample same rate); range counts 'unsure' as different / same; n=40, no confidence interval"
   }
  },
  "timing": {
-  "feature_ms_per_1k_pairs": 58.2,
-  "classifier_ms_per_1k_pairs": 3.8,
+  "feature_ms_per_1k_pairs": 61.3,
+  "classifier_ms_per_1k_pairs": 3.3,
   "embedding_s_per_1k_titles_cpu": 42.9,
   "note": "4 vCPU container, BGE-m3 on CPU; embedding time from results/embed.log"
  },
