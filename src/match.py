@@ -52,15 +52,9 @@ def pick_lo(p, y):
 hi, lo = pick_hi(pva, yva), pick_lo(pva, yva)
 band = (pte >= lo) & (pte < hi)
 
-SYS = """You decide whether two retail product records refer to the same product (same manufacturer and same model; a different colour, size, capacity, pack count or a compatible accessory is a different product).
-Return JSON: {"same": true|false, "reason": "<= 20 words"}"""
-def fmt(r): return f"title: {r['title']}\nbrand: {r['brand'] or '-'}\nmodel number: {r['modelno'] or '-'}\nprice: {r['price'] or '-'}"
-def ask(pair):
-    l, r, _ = pair
-    return llm.call(SYS, f"Record A (Walmart)\n{fmt(A[l])}\n\nRecord B (Amazon)\n{fmt(B[r])}", "match")
-def verdict(d):
-    try: return bool(json.loads(d["out"])["same"])
-    except Exception: return False
+import match_llm as ml
+def ask(pair): return ml.ask(A, B, pair)
+verdict = ml.verdict
 
 idx = np.where(band)[0]
 with ThreadPoolExecutor(8) as ex: band_out = list(ex.map(ask, [Pte[i] for i in idx]))

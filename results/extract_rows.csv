@@ -1,201 +1,201 @@
-id,title,gold_brand,gold_model,rule_brand,rule_model,llm_brand,llm_model,llm_model_raw,o_rule_brand,o_llm_brand,o_rule_model,o_llm_model
-2,comprehensive two-piece 75 precision bnc jack for rg-59 set of 25,comprehensive,bj-2c7559,comprehensive,rg-59,,,,correct,missed,extra,correct_unknown
-8,brother dk2113 ql label printers continuous length tape,brother,dk2113,brother,dk2113,brother,dk2113,dk2113,correct,correct,correct,correct
-14,gear head quick 1.3 mp webcam with night vision red black,gear head,wc1200red,gear head,,gear head,,,correct,correct,correct_unknown,correct_unknown
-33,sunpak 72-in-one card reader with sim slot,sunpak,72-in-1-cr,sunpak,72-in-one,sunpak,,,correct,correct,extra,correct_unknown
-54,canon imageformula dr-2010c compact color scanner,canon,dr-2010c,canon,dr-2010c,canon,dr-2010c,dr-2010c,correct,correct,correct,correct
-56,edge tech proshot 4gb sdhc class 6 memory card,edge tech,pe209780,edge tech,,edge tech,,,correct,correct,correct_unknown,correct_unknown
-73,hp ce250a black toner cartridge,hp,ce250a,hp,ce250a,hp,ce250a,ce250a,correct,correct,correct,correct
-87,vizio 37 class lcd 1080p 120hz hdtv e371va refurbished,vizio,e371va,vizio,1080p,vizio,e371va,e371va,correct,correct,wrong,correct
-95,hp ce505xd black laserjet print cartridges 2pk,hp,hp ce505xd,hp,ce505xd,hp,ce505xd,ce505xd,correct,correct,wrong,wrong
-102,panasonic kx-tga660b dect 6.0 plus digital cordless handset black,panasonic,kx-tga660b,panasonic,kx-tga660b,panasonic,kx-tga660b,kx-tga660b,correct,correct,correct,correct
-108,imation 26607 rdx cartridge hard drive,imation,26607,imation,,imation,26607,26607,correct,correct,missed,correct
-109,lacie 130752 rugged hard drive sleeves,lacie,130752,lacie,,lacie,130752,130752,correct,correct,missed,correct
-131,sabrent usb 2.0 wireless 802.11 g adapter,sabrent,nt-wghu,sabrent,,sabrent,,,correct,correct,correct_unknown,correct_unknown
-163,cp technologies levelone wan-2140 panel antenna,cp tech,wan-2140,,wan-2140,cp technologies,wan-2140,wan-2140,missed,wrong,correct,correct
-167,sony premium ex earbuds mdrex57lp blk,sony,mdrex57lp/blk,sony,mdrex57lp,sony,mdrex57lp,mdrex57lp,correct,correct,wrong,wrong
-180,fellowes vinyl cd dvd sleeves 50-pack,fellowes,90659,fellowes,50-pack,fellowes,,,correct,correct,extra,correct_unknown
-248,razer lachesis gaming mouse,razer,rz01-00170500-r3u1,razer,,razer,lachesis,lachesis,correct,correct,correct_unknown,extra
-285,mustang 84 fixed screen high contrast in white,mustang,sc-f84w4 :3,mustang,,mustang,,,correct,correct,correct_unknown,correct_unknown
-292,case logic universal mp3 sport case - medium,case logic,120579,case logic,,case logic,,,correct,correct,correct_unknown,correct_unknown
-298,at touch screen price with new 2-yr contract,at t,focus,,,,,,missed,missed,correct_unknown,correct_unknown
-300,draper glass beaded traveller portable screen - 73 diagonal hdtv format,draper,230124,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-305,v7 10 cat5e snagless network patch cable blue,v7,v7n3c5e-10f-blus,v7,cat5e,v7,,,correct,correct,extra,correct_unknown
-310,logitech usb webcam c270h,logitech,c270h,logitech,c270h,logitech,c270h,c270h,correct,correct,correct,correct
-321,midland avp-h1 motorcycle microphone speakers for gmrs frs radios,midland,avp-h1,midland,avp-h1,midland,avp-h1,avp-h1,correct,correct,correct,correct
-329,verbatim 95097 16x dvd r media,verbatim,95097,verbatim,,verbatim,95097,95097,correct,correct,missed,correct
-330,scosche increased dynamic range chameleon earphones idr355md,scosche,idr355md,scosche,idr355md,scosche,idr355md,idr355md,correct,correct,correct,correct
-336,xerox 108r00657 extended-capacity maintenance kit for work centre c2424,xerox,108r00657,xerox,108r00657,xerox,108r00657,108r00657,correct,correct,correct,correct
-359,arkon bbbold112 deluxe non-skid weighted dashboard mount with safety hook for blackberry bold 9900,arkon,bbbold112,arkon,bbbold112,arkon,bbbold112,bbbold112,correct,correct,correct,correct
-362,xerox 108r00602 maintenance kit,xerox,108r00602,xerox,108r00602,xerox,108r00602,108r00602,correct,correct,correct,correct
-380,cables to go 2m vga video cable adapter,cables to go,54187,cables to go,,cables to go,,,correct,correct,correct_unknown,correct_unknown
-382,casio exilim ex-zs5 14.1 mp digital camera silver w 5x optical zoom 2.7 lcd display,casio,,casio,ex-zs5,casio,ex-zs5,ex-zs5,correct,correct,extra,extra
-386,toshiba 19 ultra slim 19slv411u,toshiba,19slv411,toshiba,19slv411u,toshiba,19slv411u,19slv411u,correct,correct,correct,correct
-391,energizer max aaa 6pk,energizer,e92bp-6r,energizer,,energizer,,,correct,correct,correct_unknown,correct_unknown
-392,cyberpower trvl918 3-outlet travel surge protector,cyberpower,trvl918,cyberpower,trvl918,cyberpower,trvl918,trvl918,correct,correct,correct,correct
-417,da-lite da-plex standard rear projection screen - 60 x 80 video format,da-lite,27544,da-lite,,da-lite,da-plex,da-plex,correct,correct,correct_unknown,extra
-423,grip 43096 10 piece 12 inch x 1 4 inch heat shrink tubes,grip,43096,grip,,grip,43096,43096,correct,correct,missed,correct
-429,western digital 2tb my book studio edition ii external hard drive,western digital,wdh2q20000n,western digital,,western digital,studio edition ii,studio edition ii,correct,correct,correct_unknown,extra
-433,apc professional surgearrest 8 outlet 2 pairs phone line protection 120v,apc,pro8t2,apc,,apc,,,correct,correct,correct_unknown,correct_unknown
-436,sparkle power spi3001uh-b204 spi3001uh atx12v power supply,sparkle power,spi3001uh-b204,sparkle,spi3001uh-b204,sparkle power,spi3001uh-b204,spi3001uh-b204,wrong,correct,correct,correct
-440,draper matte white baronet electric screen - ntsc 7 diagonal,draper,129007,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-447,ematic articulating wall mount kit for 15 tv includes 6ft hdmi cable cleaning solution cleaning cloth emw3202,ematic,emw3202,ematic,emw3202,ematic,emw3202,emw3202,correct,correct,correct,correct
-457,asus black 10.1 eee seashell 1015px-pu17-bk netbook pc with intel atom dual-core n570 processor and windows 7 starter,asus,1015px-pu17-bk,asus,1015px-pu17-bk,asus,1015px-pu17-bk,1015px-pu17-bk,correct,correct,correct,correct
-480,belkin f8v3311b10 hdmi cable,belkin,f8v3311b10,belkin,f8v3311b10,belkin,f8v3311b10,f8v3311b10,correct,correct,correct,correct
-483,micronet mde1000 1tb fantom g-force megadisk usb 2.0 esata raid sub system,micronet,mde1000,micronet,mde1000,micronet,mde1000,mde1000,correct,correct,correct,correct
-486,draper glass beaded rolleramic electric screen - av format 7 x 9,draper,115039,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-494,3m address labels 3700-c,3m,3700-c,3m,3700-c,3m,3700-c,3700-c,correct,correct,correct,correct
-522,veho vcca002wpc waterproof case for muvi muviturin,veho,vcca002wpc,veho,vcca002wpc,veho,vcca002wpc,vcca002wpc,correct,correct,correct,correct
-533,grip 43108 30 piece heat shrink tube set,grip,43108,grip,,grip,43108,43108,correct,correct,missed,correct
-549,edge 2gb 2x1gb ecc pc2-4200 cl4 ddr2 kt intelliserver 30r5149,edge,peibm30r5149,edge,2x1gb,,30r5149,30r5149,correct,missed,extra,extra
-565,victor 1570-6 desktop two-color printing calculator,victor,15706,victor,,victor,1570-6,1570-6,correct,correct,missed,correct
-568,asus white 10.1 eee seashell 1015pn-pu27-wt netbook pc with intel atom dual-core n570 processor and windows 7 starter,asus,1015pn-pu27-wt,asus,1015pn-pu27-wt,asus,1015pn-pu27-wt,1015pn-pu27-wt,correct,correct,correct,correct
-594,uniden d2998 dect 6.0 loud and clear digital answering system with cordless handset,uniden,d2998,uniden,d2998,uniden,d2998,d2998,correct,correct,correct,correct
-602,elmer s corrugated display board 48 white 25-carton,,730300,,25-carton,elmer s,,,correct_unknown,extra,extra,correct_unknown
-669,creative labs sound blaster tactic3d alpha,creative labs,gh012000003,creative labs,tactic3d,creative labs,tactic3d alpha,tactic3d alpha,correct,correct,extra,extra
-679,cyberpower 900 joules 6-outlet surge protector,cyberpower,615,cyberpower,6-outlet,cyberpower,,,correct,correct,extra,correct_unknown
-683,nikon coolpix s70 brown 12.1 mp digital camera with 5x optical zoom w 50 bonus prints,nikon,s70 brown,nikon,,nikon,coolpix s70,coolpix s70,correct,correct,missed,wrong
-687,startech.com pex1p 1 port pcie dp parallel adapter card,startech,pex1p,startech.com,pex1p,startech.com,pex1p,pex1p,correct,correct,correct,correct
-693,canon mp41dhii printing calculator,canon,mp41dhii,canon,mp41dhii,canon,mp41dhii,mp41dhii,correct,correct,correct,correct
-712,startech.com rpsma10mf 10ft rp-sma to sma antenna adapter cable,startech,rpsma10mf,startech.com,rpsma10mf,startech.com,rpsma10mf,rpsma10mf,correct,correct,correct,correct
-714,vivitar high definition .43 x wide angle lens attachment,vivitar,viv-43-58w,vivitar,,vivitar,,,correct,correct,correct_unknown,correct_unknown
-717,alera lcd crt mobile computer security cabinet 26w x 24d x 63h light gray,alera,alecc616326lg,alera,,alera,,,correct,correct,correct_unknown,correct_unknown
-721,peerless paramount articulating flat panel wall arm 37 to 60 screens,peerless,,peerless,,peerless paramount,,,correct,wrong,correct_unknown,correct_unknown
-727,draper glass beaded envoy electric screen - widescreen 132 diagonal,draper,112055,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-791,chief manufacturing video conferencing plasma cart 42 - 61,chief manufacturing,ppcu,chief manufacturing,,chief manufacturing,,,correct,correct,correct_unknown,correct_unknown
-805,apricorn 250gb padlock 256-bit hardware-encrypted portable drive,apricorn,a25-pl256-250,apricorn,256-bit,apricorn,,,correct,correct,extra,correct_unknown
-830,3m dry-erase board w marker accessory tray 8 x4 mahogany,3m,,3m,,3m,,,correct,correct,correct_unknown,correct_unknown
-857,trendnet tew-690ap wireless n access point,trendnet,tew-690ap,trendnet,tew-690ap,trendnet,tew-690ap,tew-690ap,correct,correct,correct,correct
-864,fellowes office suites monitor riser 8031101,fellowes,8031101,fellowes,,fellowes,8031101,8031101,correct,correct,missed,correct
-880,samsill altego 15.6 sleeve pink,samsill,36023samsill,samsill,,samsill,,,correct,correct,correct_unknown,correct_unknown
-890,q-see qc444-411-5 4-channel video surveillance system,q-see,qc444-411-5,q-see,qc444-411-5,q-see,qc444-411-5,qc444-411-5,correct,correct,correct,correct
-897,sony dr320dpvb voip pc audio headset black,sony,dr320dpvb,sony,dr320dpvb,sony,dr320dpvb,dr320dpvb,correct,correct,correct,correct
-920,xantech sllc1 speaker level to line converter,xantech,sllc1,xantech,sllc1,xantech,sllc1,sllc1,correct,correct,correct,correct
-926,rolodex petite open tray card file,rolodex,67060,rolodex,,rolodex,,,correct,correct,correct_unknown,correct_unknown
-944,brother tn360 black toner cartridge,brother,tn360,brother,tn360,brother,tn360,tn360,correct,correct,correct,correct
-947,startech.com dvivgafm dvi to vga cable adapter - f m,startech,dvivgafm,startech.com,,startech.com,dvivgafm,dvivgafm,correct,correct,missed,correct
-950,asus 22 lcd monitor vw224t,asus,vw224t,asus,vw224t,asus,vw224t,vw224t,correct,correct,correct,correct
-973,lexmark 16 black print cartridge 10n0016,lexmark,10n0016,lexmark,10n0016,lexmark,10n0016,10n0016,correct,correct,correct,correct
-989,avery silhouette flexible poly view binder 1 capacity,avery,17232,avery,,avery,,,correct,correct,correct_unknown,correct_unknown
-991,avery index maker clear label dividers 5-tab white,avery,11416,avery,5-tab,avery,,,correct,correct,extra,correct_unknown
-997,dj tech ivisa 50 light portable pa system with ipod player controller 50 watts,dj tech,ivisa 50 light,dj tech,,dj tech,ivisa 50,ivisa 50,correct,correct,missed,wrong
-1006,gn netcom 2403-820-105 jabra biz 2400 headset,gn netcom,2403-820-105,gn netcom,,gn netcom,2403-820-105,2403-820-105,correct,correct,missed,correct
-1008,microsoft 340-01230 visual foxpro v. 9.0 professional edition - upgrade,microsoft,340-01230,microsoft,,microsoft,340-01230,340-01230,correct,correct,missed,correct
-1021,samsill altego 15 neoprene laptop sleeve platinum,samsill,36031samsill,samsill,,samsill,,,correct,correct,correct_unknown,correct_unknown
-1045,startech vga video extender over cat5 point to point,startech,st121utpep,startech,cat5,startech,,,correct,correct,extra,correct_unknown
-1056,benq 20 widescreen led monitor gl2030 black,benq,9h . l4mln.iba,benq,gl2030,benq,gl2030,gl2030,correct,correct,extra,extra
-1059,vizio 22 ultra slim design rbm220va refurbished,vizio,rbm220va,vizio,rbm220va,vizio,rbm220va,rbm220va,correct,correct,correct,correct
-1076,3m mp114yl tropical beach mouse pad,3m,mp114yl,3m,mp114yl,3m,mp114yl,mp114yl,correct,correct,correct,correct
-1086,peerless dual screen cartridge for fpz-600,peerless,,peerless,fpz-600,peerless,fpz-600,fpz-600,correct,correct,extra,extra
-1093,crown clean step dirt grabber mat 60-sheet refill pad 4 ct,crown,wcrplpdw,crown,60-sheet,crown clean,,,correct,wrong,extra,correct_unknown
-1150,webster s spelling corrector plus ncs101,franklin,ncs101,webster,ncs101,webster s,ncs101,ncs101,extra,extra,correct,correct
-1157,samsung dvd-c500 up-convert dvd player,samsung,dvd-c500,samsung,dvd-c500,samsung,dvd-c500,dvd-c500,correct,correct,correct,correct
-1158,draper m1300 premier electric screen - ntsc 11 diagonal,draper,101183,draper,m1300,draper,m1300,m1300,correct,correct,extra,extra
-1172,acco vinyl report cover prong clip letter 1 2 capacity 10-pack,acco,26101,acco,10-pack,acco,,,correct,correct,extra,correct_unknown
-1187,sony dsc-h70 black 16.2 mp digital camera bundle w 10x optical zoom 3.0 lcd display case and 4gb sd card w 50 bonus prints,sony,dsc-h70 / bbdl,sony,dsc-h70,sony,dsc-h70,dsc-h70,correct,correct,extra,extra
-1200,verbatim 95003 3x dvd-ram double-sided media,verbatim,95003,verbatim,,verbatim,95003,95003,correct,correct,missed,correct
-1222,iwave ia300 universal car holder for gps and ipod iphone,iwave,ia300,iwave,ia300,iwave,ia300,ia300,correct,correct,correct,correct
-1231,vizio 42 class lcd 1080p 120hz hdtv e421vl,vizio,e421vl,vizio,1080p,vizio,e421vl,e421vl,correct,correct,wrong,correct
-1240,visioneer prw120-wu roadwarrior patriot sheetfed scanner,visioneer,prw120-wu,visioneer,prw120-wu,visioneer,prw120-wu,prw120-wu,correct,correct,correct,correct
-1241,sharpie retractable permanent markers fine point set of 12 black,sharpie,32701,sharpie,,sharpie,,,correct,correct,correct_unknown,correct_unknown
-1251,diamond radeon hd 5450 pci-e 512mb ddr3 graphics card,diamond,5450pe3512sb,diamond,ddr3,diamond,radeon hd 5450,radeon hd 5450,correct,correct,extra,extra
-1271,verbatim 4.7 gb 16x dvd-r lightscribe 1.2 30 packs cake box disc,verbatim,95339,verbatim,,verbatim,,,correct,correct,correct_unknown,correct_unknown
-1299,sony h series np-fh50 actiforce infolithium battery hybrid,sony,npfh50,sony,np-fh50,sony,np-fh50,np-fh50,correct,correct,correct,correct
-1321,fellowes 91441 gel crystal mouse pad with wrist rest,fellowes,91441,fellowes,,fellowes,91441,91441,correct,correct,missed,correct
-1326,skooba design 12 wrap in black,skooba design,890-312,skooba design,,skooba design,,,correct,correct,correct_unknown,correct_unknown
-1336,case logic 16.2 laptop case gray,case logic,ula-116gray,case logic,,case logic,,,correct,correct,correct_unknown,correct_unknown
-1355,cooler master vortex plus cpu cooler,coolermaster,rrvtps28pkr1,cooler master,,cooler master,vortex plus,vortex plus,correct,correct,correct_unknown,extra
-1363,panasonic slimz over-ear headphone black pink rp-hx40-pk,panasonic,rp-hx40-pk,panasonic,rp-hx40-pk,panasonic,rp-hx40-pk,rp-hx40-pk,correct,correct,correct,correct
-1381,kodak hard case kodak small grippable tripod and kodak 8gb sd memory card value bundle,kodak,,kodak,,kodak,,,correct,correct,correct_unknown,correct_unknown
-1386,avery recyclable binder 1-1 2 capacity red,avery,50007,avery,,avery,,,correct,correct,correct_unknown,correct_unknown
-1405,ibm 28p2010 black toner cartridge,ibm,28p2010,ibm,28p2010,ibm,28p2010,28p2010,correct,correct,correct,correct
-1413,logitech 910-002463 wireless mouse m305 silver filament,logitech,910-002463,logitech,m305,logitech,910-002463,910-002463,correct,correct,wrong,correct
-1443,belkin basic wireless n150 usb adapter,belkin,f7d1101,belkin,n150,belkin,,,correct,correct,extra,correct_unknown
-1446,bic grip roller pen 0.5 mm black 1-dozen,bic,grem11-blk,bic,1-dozen,bic,,,correct,correct,extra,correct_unknown
-1448,gemini cdmp-1400 pro media player cd mp3 usb,gemini,cdmp-1400,gemini,cdmp-1400,gemini,cdmp-1400,cdmp-1400,correct,correct,correct,correct
-1462,mmf industries self-adhesive currency straps,,216070b16,mmf,,mmf industries,,,extra,extra,correct_unknown,correct_unknown
-1466,roocase executive leather portfolio case for samsung galaxy tab p1000,roocase,212537,roocase,p1000,roocase,,,correct,correct,extra,correct_unknown
-1467,slappa ladies damask netbook sleeve in white,slappa,nsv-121,slappa,,slappa,,,correct,correct,correct_unknown,correct_unknown
-1486,startech.com pci1394 4 4 port ieee 1394 firewire pci card,startech,pci1394_4,startech.com,pci1394,startech.com,,,correct,correct,wrong,missed
-1505,targus 15.4 groove laptop backpack,targus,cvr600-wit,targus,,targus,,,correct,correct,correct_unknown,correct_unknown
-1515,targus 17 blacktop 17e deluxe laptop case w dome protection cpt401dus,targus,cpt401dus,targus,cpt401dus,targus,cpt401dus,cpt401dus,correct,correct,correct,correct
-1520,iomega 33716 70gb rev media,iomega,33716,iomega,,iomega,33716,33716,correct,correct,missed,correct
-1522,hp q1413a universal heavyweight coated paper,hp,q1413a,hp,q1413a,hp,q1413a,q1413a,correct,correct,correct,correct
-1527,bic great erase grip chisel dry erase marker black 12pk,bic,gdem11-blk,bic,,bic,,,correct,correct,correct_unknown,correct_unknown
-1582,jaton 3dforce6200twin-lp geforce 6200 graphics card,jaton,3dforce6200twin-lp,jaton,3dforce6200twin-lp,jaton,3dforce6200twin-lp,3dforce6200twin-lp,correct,correct,correct,correct
-1586,draper high contrast grey ultimate access series e electric screen - av format 8 x 10,draper,119178,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-1588,scotch bubble mailer 6 25 count,scotch,7913-25-cs,scotch,,scotch,,,correct,correct,correct_unknown,correct_unknown
-1592,zax 87303 pro series 3m composite audio video cable,zax,87303,zax,,zax,87303,87303,correct,correct,missed,correct
-1610,q-see qsbncomp10 antenna connector,q-see,qsbncomp10,q-see,qsbncomp10,q-see,qsbncomp10,qsbncomp10,correct,correct,correct,correct
-1617,maxell 60-min minidv tapes for camcorders 4-pack,maxell,dvm-60se / 4,maxell,60-min,maxell,,,correct,correct,extra,correct_unknown
-1619,scosche dual 12v power socket,scosche,iu2ps,scosche,,scosche,,,correct,correct,correct_unknown,correct_unknown
-1622,coby dvd-224blk compact dvd player,coby,dvd-224blk,coby,dvd-224blk,coby,dvd-224blk,dvd-224blk,correct,correct,correct,correct
-1629,draper high contrast grey rolleramic electric screen - av format 70 x 70,draper,115164,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-1635,canon 0904b001aa lucia photo cyan ink tank for image prograf ipf9000 printer,canon,0904b001aa,canon,0904b001aa,canon,0904b001aa,0904b001aa,correct,correct,correct,correct
-1655,apple ipad smart cover for ipad 2 assorted colors,apple,mc939ll/a,apple,,apple,,,correct,correct,correct_unknown,correct_unknown
-1681,veho vcc004muviblk black micro dv camcorder,veho,vcc004muviblk,veho,vcc004muviblk,veho,vcc004muviblk,vcc004muviblk,correct,correct,correct,correct
-1699,pendaflex cutless watershed file folders 1 3 cut top tab letter manila 100 per box,,48434,pendaflex,,pendaflex,,,extra,extra,correct_unknown,correct_unknown
-1705,marware microshell for ipad black,,602956006664,marware,,marware,,,extra,extra,correct_unknown,correct_unknown
-1731,seiko slp-35l slide label,seiko,slp-35l,seiko,slp-35l,seiko,slp-35l,slp-35l,correct,correct,correct,correct
-1734,dell series 11 black ink,dell,330-0043,dell,,dell,,,correct,correct,correct_unknown,correct_unknown
-1738,kodak white paper cd dvd sleeves 500 pack,kodak,70554,kodak,,kodak,,,correct,correct,correct_unknown,correct_unknown
-1742,scosche 1974-99 chrysler multi kit with 1 cd storage pocket,scosche,cj1278b,scosche,,scosche,1974-99,1974-99,correct,correct,correct_unknown,extra
-1761,buffalo technology linkstation duo 1 tb 2 x 500 gb network attached storage ls-wx1 .0 tl r1,buffalo technology,lswx10tlr1,buffalo technology,ls-wx1,buffalo technology,ls-wx1 .0 tl r1,ls-wx1 .0 tl r1,correct,correct,wrong,correct
-1777,panasonic kxfa132 film cartridge and film roll,panasonic,kxfa132,panasonic,kxfa132,panasonic,kxfa132,kxfa132,correct,correct,correct,correct
-1845,pioneer 6.5 3-way speakers 300w,pioneer,ts-a1674r,pioneer,3-way,pioneer,,,correct,correct,extra,correct_unknown
-1846,canon psc-4100 deluxe soft case compatible with sx-30 canon camera,canon,psc-4100,canon,psc-4100,canon,psc-4100,psc-4100,correct,correct,correct,correct
-1849,solo cup company plastic lids with tear tab,solo,lb3081,solo cup company,,solo cup company,,,wrong,wrong,correct_unknown,correct_unknown
-1878,audiovox xmp3hp headphone with built in antenna for pioneer xmp3,audiovox,xmp3hp,audiovox,xmp3hp,audiovox,xmp3hp,xmp3hp,correct,correct,correct,correct
-1932,hp 56 black inkjet cartridge c6656an,hp,c6656an,hp,c6656an,hp,c6656an,c6656an,correct,correct,correct,correct
-1936,v7 m42n01-7n 2.4 ghz wireless laser mouse with stoable nano receiver,v7,m42n01-7n,v7,m42n01-7n,v7,m42n01-7n,m42n01-7n,correct,correct,correct,correct
-1937,kingston kth-mlg4 2g 2gb ddr2 240-pin sdram server memory module,kingston,kth-mlg4 / 2g,kingston,kth-mlg4,kingston,kth-mlg4 2g,kth-mlg4 2g,correct,correct,wrong,correct
-1952,pc treasures clickit classic mouse black,pc treasures,07667,pc treasures,,pc treasures,,,correct,correct,correct_unknown,correct_unknown
-1955,post-it pop-up notes super sticky super sticky pop-up notes 3 x 3 tropical 10 90-sheet pads pack,,r33010sst,post-it,90-sheet,post-it,,,extra,extra,extra,correct_unknown
-1958,mmf industries self-adhesive currency straps,,216070c08,mmf,,mmf industries,,,extra,extra,correct_unknown,correct_unknown
-1997,d-link dgs-1005g 5-port gigabit desktop switch,d-link,dgs1005g,d-link,dgs-1005g,d-link,dgs-1005g,dgs-1005g,correct,correct,correct,correct
-2022,pc tools spyware doctor 2011 1year user 3 pcs for pc,symantec,21072828,,1year,,,,correct_unknown,correct_unknown,extra,correct_unknown
-2028,acer iconia tablet bluetooth keyboard,acer,a500k01,acer,,acer,,,correct,correct,correct_unknown,correct_unknown
-2037,corsair xms2 4 gb 2 x 2 gb pc2-6400 800 mhz 240-pin ddr2 dual-channel memory kit - twin2x4096-6400c5,corsair,twin2x4096-6400c5,corsair,xms2,corsair,twin2x4096-6400c5,twin2x4096-6400c5,correct,correct,wrong,correct
-2040,skooba design skooba skin 1617 large laptop sleeve in blue microsuede with blue lining,skooba design,725-303,skooba design,,skooba design,1617,1617,correct,correct,correct_unknown,extra
-2051,iogear 2.4 ghz multimedia keyboard black,iogear,gkm561rw4,iogear,,iogear,,,correct,correct,correct_unknown,correct_unknown
-2062,brother lc51c cyan inkjet cartridge for mfc-240c multi-function printer,brother,lc51c,brother,lc51c,brother,lc51c,lc51c,correct,correct,correct,correct
-2068,draper diamondscreen rear projection screen with system 400 black frame - 160 diagonal ntsc format,draper,127149,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-2070,case logic kindle dx case,case logic,153344,case logic,,case logic,,,correct,correct,correct_unknown,correct_unknown
-2071,lexar media ljdff8gbasbna 4gb jumpdrive firefly usb 2.0 flash drive,lexar media,ljdff8gbasbna,lexar media,ljdff8gbasbna,lexar media,ljdff8gbasbna,ljdff8gbasbna,correct,correct,correct,correct
-2084,hp webcam hd 3110,hp,hp bk357aa,hp,,hp,3110,3110,correct,correct,correct_unknown,extra
-2091,scosche fptm mirrored screen protector kit for ipod touch 4g 2pk,scosche,fptm,scosche,,scosche,,,correct,correct,missed,missed
-2100,imation 26654 swivel 8gb usb2 .0 flash drive,imation,26654,imation,usb2,imation,26654,26654,correct,correct,wrong,correct
-2114,da-lite video spectra 1.5 advantage manual with csr - video format 84 diagonal,da-lite,85703,da-lite,,da-lite,,,correct,correct,correct_unknown,correct_unknown
-2135,epson s041226 very high resolution print paper,epson,s041226,epson,s041226,epson,s041226,s041226,correct,correct,correct,correct
-2149,kodak easyshare m552 dark pink 14mp digital camera w 5x optical zoom 2.7 lcd display w 50 bonus prints,kodak,m552pink,kodak,m552,kodak,easyshare m552,easyshare m552,correct,correct,extra,extra
-2155,ape case ac252 tri-fold digital camera case passport travel wallet,ape case,ac252,ape case,ac252,ape case,ac252,ac252,correct,correct,correct,correct
-2183,hp c8560a drum unit,hp,c8563a,hp,c8560a,hp,c8560a,c8560a,correct,correct,extra,extra
-2252,3m o-cel-o sponge with 3m stayfresh technology 4pk,3m,7274t,3m,,3m,,,correct,correct,correct_unknown,correct_unknown
-2274,brother tc20 laminated tape cartridge,brother,tc20,brother,tc20,brother,,,correct,correct,correct,missed
-2280,draper matte white ultimate access series e electric screen - ntsc 15 diagonal,draper,119019,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-2291,westinghouse 32 class lcd 1080p 60hz hdtv vr-3225,vizio,vr-3225,westinghouse,1080p,westinghouse,vr-3225,vr-3225,extra,extra,wrong,correct
-2292,hp c5055a hp90 print head cleaner cyan,hp,c5055a,hp,c5055a,hp,c5055a,c5055a,correct,correct,correct,correct
-2336,kimberly-clark professional scott hard white towels 12 ct,kimberly-clark professional,02068,kimberly-clark professional,,kimberly-clark professional,,,correct,correct,correct_unknown,correct_unknown
-2337,edge tech diskgo 500gb external superspeed usb 3.0 hard drive,edge tech,pe227821,edge tech,,edge tech,,,correct,correct,correct_unknown,correct_unknown
-2361,da-lite da-glas standard rear projection screen - 50 x 50 av format,da-lite,27628,da-lite,,da-lite,da-glas,da-glas,correct,correct,correct_unknown,extra
-2367,tandberg data 5678-2 slr100 cleaning cartridge,tandberg,5678-2,tandberg,slr100,tandberg data,5678-2 slr100,5678-2 slr100,correct,wrong,wrong,wrong
-2373,magellan triton carrying case for 200 300 400 500,magellan,930-0023-001,magellan,,magellan,,,correct,correct,correct_unknown,correct_unknown
-2376,vistablet 98-905w10050-000 mini graphics tablet,vistablet,98-905w10050-000,vistablet,98-905w10050-000,vistablet,98-905w10050-000,98-905w10050-000,correct,correct,correct,correct
-2379,axis gk-013 107-key ps 2 keyboard black,axis,gk-013,axis,gk-013,axis,gk-013,gk-013,correct,correct,correct,correct
-2382,draper hidef grey access series v electric screen - ntsc 150 diagonal,draper,102309,draper,,draper,,,correct,correct,correct_unknown,correct_unknown
-2395,casio exilim ex-zs10 14.1 mp digital camera blue w 5x optical zoom 2.7 lcd display,casio,ex-zs10be,casio,ex-zs10,casio,ex-zs10,ex-zs10,correct,correct,extra,extra
-2396,crown super-soaker polypropylene wiper mat with gripper bottom 45 x 67 charcoal,crown,ssr046ch,crown,,crown,,,correct,correct,correct_unknown,correct_unknown
-2414,trendnet tu2-700 7-port high speed usb hub w power adapter,trendnet,tu2-700,trendnet,tu2-700,trendnet,tu2-700,tu2-700,correct,correct,correct,correct
-2427,evga geforce gtx460 1gb superclock,evga,01gp31373ar,evga,gtx460,evga,gtx460,gtx460,correct,correct,extra,extra
-2450,hp q1426a universal high gloss photo paper,hp,q1426a,hp,q1426a,hp,q1426a,q1426a,correct,correct,correct,correct
-2466,adobe software web premium cs5 .5 mac,adobe,adbcd21896mcae,adobe software,,adobe,,,wrong,correct,correct_unknown,correct_unknown
-2469,hon 500 series two-drawer lateral file black,hon,572lp,hon,,hon,500 series,500 series,correct,correct,correct_unknown,extra
-2478,mace security easy watch hidden camera in pir motion detector housing,mace security,ewc-pir-rj11,mace security,,mace,,,correct,wrong,correct_unknown,correct_unknown
-2488,rca cassette adapter,rca,ah760r,rca,,rca,,,correct,correct,correct_unknown,correct_unknown
-2501,3m laptop lcd privacy computer filter pf14 .0 w,3m,pf14 .0 w,3m,pf14,3m,pf14 .0 w,pf14 .0 w,correct,correct,wrong,correct
-2502,svat twr301-gx012 digital wireless dvr security system with receiver sd card recording and long range night vision cameras,svat electronics,twr301-gx012,svat,twr301-gx012,svat,twr301-gx012,twr301-gx012,extra,extra,correct,correct
-2504,da-lite da-glas deluxe rear projection screen - 40 1 4 x 53 3 4 video format,da-lite,27655,da-lite,,da-lite,da-glas deluxe,da-glas deluxe,correct,correct,correct_unknown,extra
-2519,buffalo network usb print server lpv3-u2 - print server - hi-speed usb - en fast en - 10base-t 100base-tx,buffalo technology,lpv3-u2,buffalo,lpv3-u2,buffalo,lpv3-u2,lpv3-u2,extra,extra,correct,correct
-2522,v7 m30p20-7n standard ps 2 optical mouse,v7,m30p20-7n,v7,m30p20-7n,v7,m30p20-7n,m30p20-7n,correct,correct,correct,correct
-2523,apc line-r 1200va line conditioner with automatic voltage regulator le1200,apc,le1200,apc,1200va,apc,le1200,le1200,correct,correct,wrong,correct
-2544,crown mat-a-dor entrance antifatigue rubber mat 24 x 32 black,crown,masr42bk,crown,,crown,,,correct,correct,correct_unknown,correct_unknown
+id,title,gold_brand,gold_model,rule_brand,rule_model,llm_brand,llm_model,llm_model_raw,o_rule_brand,o_llm_brand,o_rule_model,o_llm_model,s_rule_model,s_llm_model,s_rule_brand,s_llm_brand
+2,comprehensive two-piece 75 precision bnc jack for rg-59 set of 25,comprehensive,bj-2c7559,comprehensive,rg-59,,,,correct,missed,extra,correct_unknown,extra,correct_unknown,correct,missed
+8,brother dk2113 ql label printers continuous length tape,brother,dk2113,brother,dk2113,brother,dk2113,dk2113,correct,correct,correct,correct,correct,correct,correct,correct
+14,gear head quick 1.3 mp webcam with night vision red black,gear head,wc1200red,gear head,,gear head,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+33,sunpak 72-in-one card reader with sim slot,sunpak,72-in-1-cr,sunpak,72-in-one,sunpak,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+54,canon imageformula dr-2010c compact color scanner,canon,dr-2010c,canon,dr-2010c,canon,dr-2010c,dr-2010c,correct,correct,correct,correct,correct,correct,correct,correct
+56,edge tech proshot 4gb sdhc class 6 memory card,edge tech,pe209780,edge tech,,edge tech,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+73,hp ce250a black toner cartridge,hp,ce250a,hp,ce250a,hp,ce250a,ce250a,correct,correct,correct,correct,correct,correct,correct,correct
+87,vizio 37 class lcd 1080p 120hz hdtv e371va refurbished,vizio,e371va,vizio,1080p,vizio,e371va,e371va,correct,correct,wrong,correct,wrong,correct,correct,correct
+95,hp ce505xd black laserjet print cartridges 2pk,hp,hp ce505xd,hp,ce505xd,hp,ce505xd,ce505xd,correct,correct,wrong,wrong,wrong,wrong,correct,correct
+102,panasonic kx-tga660b dect 6.0 plus digital cordless handset black,panasonic,kx-tga660b,panasonic,kx-tga660b,panasonic,kx-tga660b,kx-tga660b,correct,correct,correct,correct,correct,correct,correct,correct
+108,imation 26607 rdx cartridge hard drive,imation,26607,imation,,imation,26607,26607,correct,correct,missed,correct,missed,correct,correct,correct
+109,lacie 130752 rugged hard drive sleeves,lacie,130752,lacie,,lacie,130752,130752,correct,correct,missed,correct,missed,correct,correct,correct
+131,sabrent usb 2.0 wireless 802.11 g adapter,sabrent,nt-wghu,sabrent,,sabrent,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+163,cp technologies levelone wan-2140 panel antenna,cp tech,wan-2140,,wan-2140,cp technologies,wan-2140,wan-2140,missed,wrong,correct,correct,correct,correct,missed,wrong
+167,sony premium ex earbuds mdrex57lp blk,sony,mdrex57lp/blk,sony,mdrex57lp,sony,mdrex57lp,mdrex57lp,correct,correct,wrong,wrong,wrong,wrong,correct,correct
+180,fellowes vinyl cd dvd sleeves 50-pack,fellowes,90659,fellowes,50-pack,fellowes,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+248,razer lachesis gaming mouse,razer,rz01-00170500-r3u1,razer,,razer,lachesis,lachesis,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+285,mustang 84 fixed screen high contrast in white,mustang,sc-f84w4 :3,mustang,,mustang,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+292,case logic universal mp3 sport case - medium,case logic,120579,case logic,,case logic,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+298,at touch screen price with new 2-yr contract,at t,focus,,,,,,missed,missed,correct_unknown,correct_unknown,correct_unknown,correct_unknown,missed,missed
+300,draper glass beaded traveller portable screen - 73 diagonal hdtv format,draper,230124,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+305,v7 10 cat5e snagless network patch cable blue,v7,v7n3c5e-10f-blus,v7,cat5e,v7,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+310,logitech usb webcam c270h,logitech,c270h,logitech,c270h,logitech,c270h,c270h,correct,correct,correct,correct,correct,correct,correct,correct
+321,midland avp-h1 motorcycle microphone speakers for gmrs frs radios,midland,avp-h1,midland,avp-h1,midland,avp-h1,avp-h1,correct,correct,correct,correct,correct,correct,correct,correct
+329,verbatim 95097 16x dvd r media,verbatim,95097,verbatim,,verbatim,95097,95097,correct,correct,missed,correct,missed,correct,correct,correct
+330,scosche increased dynamic range chameleon earphones idr355md,scosche,idr355md,scosche,idr355md,scosche,idr355md,idr355md,correct,correct,correct,correct,correct,correct,correct,correct
+336,xerox 108r00657 extended-capacity maintenance kit for work centre c2424,xerox,108r00657,xerox,108r00657,xerox,108r00657,108r00657,correct,correct,correct,correct,correct,correct,correct,correct
+359,arkon bbbold112 deluxe non-skid weighted dashboard mount with safety hook for blackberry bold 9900,arkon,bbbold112,arkon,bbbold112,arkon,bbbold112,bbbold112,correct,correct,correct,correct,correct,correct,correct,correct
+362,xerox 108r00602 maintenance kit,xerox,108r00602,xerox,108r00602,xerox,108r00602,108r00602,correct,correct,correct,correct,correct,correct,correct,correct
+380,cables to go 2m vga video cable adapter,cables to go,54187,cables to go,,cables to go,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+382,casio exilim ex-zs5 14.1 mp digital camera silver w 5x optical zoom 2.7 lcd display,casio,,casio,ex-zs5,casio,ex-zs5,ex-zs5,correct,correct,extra,extra,extra,extra,correct,correct
+386,toshiba 19 ultra slim 19slv411u,toshiba,19slv411,toshiba,19slv411u,toshiba,19slv411u,19slv411u,correct,correct,correct,correct,wrong,wrong,correct,correct
+391,energizer max aaa 6pk,energizer,e92bp-6r,energizer,,energizer,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+392,cyberpower trvl918 3-outlet travel surge protector,cyberpower,trvl918,cyberpower,trvl918,cyberpower,trvl918,trvl918,correct,correct,correct,correct,correct,correct,correct,correct
+417,da-lite da-plex standard rear projection screen - 60 x 80 video format,da-lite,27544,da-lite,,da-lite,da-plex,da-plex,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+423,grip 43096 10 piece 12 inch x 1 4 inch heat shrink tubes,grip,43096,grip,,grip,43096,43096,correct,correct,missed,correct,missed,correct,correct,correct
+429,western digital 2tb my book studio edition ii external hard drive,western digital,wdh2q20000n,western digital,,western digital,studio edition ii,studio edition ii,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+433,apc professional surgearrest 8 outlet 2 pairs phone line protection 120v,apc,pro8t2,apc,,apc,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+436,sparkle power spi3001uh-b204 spi3001uh atx12v power supply,sparkle power,spi3001uh-b204,sparkle,spi3001uh-b204,sparkle power,spi3001uh-b204,spi3001uh-b204,wrong,correct,correct,correct,correct,correct,wrong,correct
+440,draper matte white baronet electric screen - ntsc 7 diagonal,draper,129007,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+447,ematic articulating wall mount kit for 15 tv includes 6ft hdmi cable cleaning solution cleaning cloth emw3202,ematic,emw3202,ematic,emw3202,ematic,emw3202,emw3202,correct,correct,correct,correct,correct,correct,correct,correct
+457,asus black 10.1 eee seashell 1015px-pu17-bk netbook pc with intel atom dual-core n570 processor and windows 7 starter,asus,1015px-pu17-bk,asus,1015px-pu17-bk,asus,1015px-pu17-bk,1015px-pu17-bk,correct,correct,correct,correct,correct,correct,correct,correct
+480,belkin f8v3311b10 hdmi cable,belkin,f8v3311b10,belkin,f8v3311b10,belkin,f8v3311b10,f8v3311b10,correct,correct,correct,correct,correct,correct,correct,correct
+483,micronet mde1000 1tb fantom g-force megadisk usb 2.0 esata raid sub system,micronet,mde1000,micronet,mde1000,micronet,mde1000,mde1000,correct,correct,correct,correct,correct,correct,correct,correct
+486,draper glass beaded rolleramic electric screen - av format 7 x 9,draper,115039,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+494,3m address labels 3700-c,3m,3700-c,3m,3700-c,3m,3700-c,3700-c,correct,correct,correct,correct,correct,correct,correct,correct
+522,veho vcca002wpc waterproof case for muvi muviturin,veho,vcca002wpc,veho,vcca002wpc,veho,vcca002wpc,vcca002wpc,correct,correct,correct,correct,correct,correct,correct,correct
+533,grip 43108 30 piece heat shrink tube set,grip,43108,grip,,grip,43108,43108,correct,correct,missed,correct,missed,correct,correct,correct
+549,edge 2gb 2x1gb ecc pc2-4200 cl4 ddr2 kt intelliserver 30r5149,edge,peibm30r5149,edge,2x1gb,,30r5149,30r5149,correct,missed,extra,extra,extra,extra,correct,missed
+565,victor 1570-6 desktop two-color printing calculator,victor,15706,victor,,victor,1570-6,1570-6,correct,correct,missed,correct,missed,correct,correct,correct
+568,asus white 10.1 eee seashell 1015pn-pu27-wt netbook pc with intel atom dual-core n570 processor and windows 7 starter,asus,1015pn-pu27-wt,asus,1015pn-pu27-wt,asus,1015pn-pu27-wt,1015pn-pu27-wt,correct,correct,correct,correct,correct,correct,correct,correct
+594,uniden d2998 dect 6.0 loud and clear digital answering system with cordless handset,uniden,d2998,uniden,d2998,uniden,d2998,d2998,correct,correct,correct,correct,correct,correct,correct,correct
+602,elmer s corrugated display board 48 white 25-carton,,730300,,25-carton,elmer s,,,correct_unknown,extra,extra,correct_unknown,extra,correct_unknown,correct_unknown,extra
+669,creative labs sound blaster tactic3d alpha,creative labs,gh012000003,creative labs,tactic3d,creative labs,tactic3d alpha,tactic3d alpha,correct,correct,extra,extra,extra,extra,correct,correct
+679,cyberpower 900 joules 6-outlet surge protector,cyberpower,615,cyberpower,6-outlet,cyberpower,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+683,nikon coolpix s70 brown 12.1 mp digital camera with 5x optical zoom w 50 bonus prints,nikon,s70 brown,nikon,,nikon,coolpix s70,coolpix s70,correct,correct,missed,wrong,missed,wrong,correct,correct
+687,startech.com pex1p 1 port pcie dp parallel adapter card,startech,pex1p,startech.com,pex1p,startech.com,pex1p,pex1p,correct,correct,correct,correct,correct,correct,wrong,wrong
+693,canon mp41dhii printing calculator,canon,mp41dhii,canon,mp41dhii,canon,mp41dhii,mp41dhii,correct,correct,correct,correct,correct,correct,correct,correct
+712,startech.com rpsma10mf 10ft rp-sma to sma antenna adapter cable,startech,rpsma10mf,startech.com,rpsma10mf,startech.com,rpsma10mf,rpsma10mf,correct,correct,correct,correct,correct,correct,wrong,wrong
+714,vivitar high definition .43 x wide angle lens attachment,vivitar,viv-43-58w,vivitar,,vivitar,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+717,alera lcd crt mobile computer security cabinet 26w x 24d x 63h light gray,alera,alecc616326lg,alera,,alera,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+721,peerless paramount articulating flat panel wall arm 37 to 60 screens,peerless,,peerless,,peerless paramount,,,correct,wrong,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,wrong
+727,draper glass beaded envoy electric screen - widescreen 132 diagonal,draper,112055,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+791,chief manufacturing video conferencing plasma cart 42 - 61,chief manufacturing,ppcu,chief manufacturing,,chief manufacturing,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+805,apricorn 250gb padlock 256-bit hardware-encrypted portable drive,apricorn,a25-pl256-250,apricorn,256-bit,apricorn,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+830,3m dry-erase board w marker accessory tray 8 x4 mahogany,3m,,3m,,3m,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+857,trendnet tew-690ap wireless n access point,trendnet,tew-690ap,trendnet,tew-690ap,trendnet,tew-690ap,tew-690ap,correct,correct,correct,correct,correct,correct,correct,correct
+864,fellowes office suites monitor riser 8031101,fellowes,8031101,fellowes,,fellowes,8031101,8031101,correct,correct,missed,correct,missed,correct,correct,correct
+880,samsill altego 15.6 sleeve pink,samsill,36023samsill,samsill,,samsill,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+890,q-see qc444-411-5 4-channel video surveillance system,q-see,qc444-411-5,q-see,qc444-411-5,q-see,qc444-411-5,qc444-411-5,correct,correct,correct,correct,correct,correct,correct,correct
+897,sony dr320dpvb voip pc audio headset black,sony,dr320dpvb,sony,dr320dpvb,sony,dr320dpvb,dr320dpvb,correct,correct,correct,correct,correct,correct,correct,correct
+920,xantech sllc1 speaker level to line converter,xantech,sllc1,xantech,sllc1,xantech,sllc1,sllc1,correct,correct,correct,correct,correct,correct,correct,correct
+926,rolodex petite open tray card file,rolodex,67060,rolodex,,rolodex,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+944,brother tn360 black toner cartridge,brother,tn360,brother,tn360,brother,tn360,tn360,correct,correct,correct,correct,correct,correct,correct,correct
+947,startech.com dvivgafm dvi to vga cable adapter - f m,startech,dvivgafm,startech.com,,startech.com,dvivgafm,dvivgafm,correct,correct,missed,correct,missed,correct,wrong,wrong
+950,asus 22 lcd monitor vw224t,asus,vw224t,asus,vw224t,asus,vw224t,vw224t,correct,correct,correct,correct,correct,correct,correct,correct
+973,lexmark 16 black print cartridge 10n0016,lexmark,10n0016,lexmark,10n0016,lexmark,10n0016,10n0016,correct,correct,correct,correct,correct,correct,correct,correct
+989,avery silhouette flexible poly view binder 1 capacity,avery,17232,avery,,avery,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+991,avery index maker clear label dividers 5-tab white,avery,11416,avery,5-tab,avery,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+997,dj tech ivisa 50 light portable pa system with ipod player controller 50 watts,dj tech,ivisa 50 light,dj tech,,dj tech,ivisa 50,ivisa 50,correct,correct,missed,wrong,missed,wrong,correct,correct
+1006,gn netcom 2403-820-105 jabra biz 2400 headset,gn netcom,2403-820-105,gn netcom,,gn netcom,2403-820-105,2403-820-105,correct,correct,missed,correct,missed,correct,correct,correct
+1008,microsoft 340-01230 visual foxpro v. 9.0 professional edition - upgrade,microsoft,340-01230,microsoft,,microsoft,340-01230,340-01230,correct,correct,missed,correct,missed,correct,correct,correct
+1021,samsill altego 15 neoprene laptop sleeve platinum,samsill,36031samsill,samsill,,samsill,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1045,startech vga video extender over cat5 point to point,startech,st121utpep,startech,cat5,startech,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+1056,benq 20 widescreen led monitor gl2030 black,benq,9h . l4mln.iba,benq,gl2030,benq,gl2030,gl2030,correct,correct,extra,extra,extra,extra,correct,correct
+1059,vizio 22 ultra slim design rbm220va refurbished,vizio,rbm220va,vizio,rbm220va,vizio,rbm220va,rbm220va,correct,correct,correct,correct,correct,correct,correct,correct
+1076,3m mp114yl tropical beach mouse pad,3m,mp114yl,3m,mp114yl,3m,mp114yl,mp114yl,correct,correct,correct,correct,correct,correct,correct,correct
+1086,peerless dual screen cartridge for fpz-600,peerless,,peerless,fpz-600,peerless,fpz-600,fpz-600,correct,correct,extra,extra,extra,extra,correct,correct
+1093,crown clean step dirt grabber mat 60-sheet refill pad 4 ct,crown,wcrplpdw,crown,60-sheet,crown clean,,,correct,wrong,extra,correct_unknown,extra,correct_unknown,correct,wrong
+1150,webster s spelling corrector plus ncs101,franklin,ncs101,webster,ncs101,webster s,ncs101,ncs101,extra,extra,correct,correct,correct,correct,extra,extra
+1157,samsung dvd-c500 up-convert dvd player,samsung,dvd-c500,samsung,dvd-c500,samsung,dvd-c500,dvd-c500,correct,correct,correct,correct,correct,correct,correct,correct
+1158,draper m1300 premier electric screen - ntsc 11 diagonal,draper,101183,draper,m1300,draper,m1300,m1300,correct,correct,extra,extra,extra,extra,correct,correct
+1172,acco vinyl report cover prong clip letter 1 2 capacity 10-pack,acco,26101,acco,10-pack,acco,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+1187,sony dsc-h70 black 16.2 mp digital camera bundle w 10x optical zoom 3.0 lcd display case and 4gb sd card w 50 bonus prints,sony,dsc-h70 / bbdl,sony,dsc-h70,sony,dsc-h70,dsc-h70,correct,correct,extra,extra,extra,extra,correct,correct
+1200,verbatim 95003 3x dvd-ram double-sided media,verbatim,95003,verbatim,,verbatim,95003,95003,correct,correct,missed,correct,missed,correct,correct,correct
+1222,iwave ia300 universal car holder for gps and ipod iphone,iwave,ia300,iwave,ia300,iwave,ia300,ia300,correct,correct,correct,correct,correct,correct,correct,correct
+1231,vizio 42 class lcd 1080p 120hz hdtv e421vl,vizio,e421vl,vizio,1080p,vizio,e421vl,e421vl,correct,correct,wrong,correct,wrong,correct,correct,correct
+1240,visioneer prw120-wu roadwarrior patriot sheetfed scanner,visioneer,prw120-wu,visioneer,prw120-wu,visioneer,prw120-wu,prw120-wu,correct,correct,correct,correct,correct,correct,correct,correct
+1241,sharpie retractable permanent markers fine point set of 12 black,sharpie,32701,sharpie,,sharpie,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1251,diamond radeon hd 5450 pci-e 512mb ddr3 graphics card,diamond,5450pe3512sb,diamond,ddr3,diamond,radeon hd 5450,radeon hd 5450,correct,correct,extra,extra,extra,extra,correct,correct
+1271,verbatim 4.7 gb 16x dvd-r lightscribe 1.2 30 packs cake box disc,verbatim,95339,verbatim,,verbatim,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1299,sony h series np-fh50 actiforce infolithium battery hybrid,sony,npfh50,sony,np-fh50,sony,np-fh50,np-fh50,correct,correct,correct,correct,correct,correct,correct,correct
+1321,fellowes 91441 gel crystal mouse pad with wrist rest,fellowes,91441,fellowes,,fellowes,91441,91441,correct,correct,missed,correct,missed,correct,correct,correct
+1326,skooba design 12 wrap in black,skooba design,890-312,skooba design,,skooba design,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1336,case logic 16.2 laptop case gray,case logic,ula-116gray,case logic,,case logic,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1355,cooler master vortex plus cpu cooler,coolermaster,rrvtps28pkr1,cooler master,,cooler master,vortex plus,vortex plus,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+1363,panasonic slimz over-ear headphone black pink rp-hx40-pk,panasonic,rp-hx40-pk,panasonic,rp-hx40-pk,panasonic,rp-hx40-pk,rp-hx40-pk,correct,correct,correct,correct,correct,correct,correct,correct
+1381,kodak hard case kodak small grippable tripod and kodak 8gb sd memory card value bundle,kodak,,kodak,,kodak,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1386,avery recyclable binder 1-1 2 capacity red,avery,50007,avery,,avery,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1405,ibm 28p2010 black toner cartridge,ibm,28p2010,ibm,28p2010,ibm,28p2010,28p2010,correct,correct,correct,correct,correct,correct,correct,correct
+1413,logitech 910-002463 wireless mouse m305 silver filament,logitech,910-002463,logitech,m305,logitech,910-002463,910-002463,correct,correct,wrong,correct,wrong,correct,correct,correct
+1443,belkin basic wireless n150 usb adapter,belkin,f7d1101,belkin,n150,belkin,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+1446,bic grip roller pen 0.5 mm black 1-dozen,bic,grem11-blk,bic,1-dozen,bic,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+1448,gemini cdmp-1400 pro media player cd mp3 usb,gemini,cdmp-1400,gemini,cdmp-1400,gemini,cdmp-1400,cdmp-1400,correct,correct,correct,correct,correct,correct,correct,correct
+1462,mmf industries self-adhesive currency straps,,216070b16,mmf,,mmf industries,,,extra,extra,correct_unknown,correct_unknown,correct_unknown,correct_unknown,extra,extra
+1466,roocase executive leather portfolio case for samsung galaxy tab p1000,roocase,212537,roocase,p1000,roocase,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+1467,slappa ladies damask netbook sleeve in white,slappa,nsv-121,slappa,,slappa,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1486,startech.com pci1394 4 4 port ieee 1394 firewire pci card,startech,pci1394_4,startech.com,pci1394,startech.com,,,correct,correct,wrong,missed,wrong,missed,wrong,wrong
+1505,targus 15.4 groove laptop backpack,targus,cvr600-wit,targus,,targus,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1515,targus 17 blacktop 17e deluxe laptop case w dome protection cpt401dus,targus,cpt401dus,targus,cpt401dus,targus,cpt401dus,cpt401dus,correct,correct,correct,correct,correct,correct,correct,correct
+1520,iomega 33716 70gb rev media,iomega,33716,iomega,,iomega,33716,33716,correct,correct,missed,correct,missed,correct,correct,correct
+1522,hp q1413a universal heavyweight coated paper,hp,q1413a,hp,q1413a,hp,q1413a,q1413a,correct,correct,correct,correct,correct,correct,correct,correct
+1527,bic great erase grip chisel dry erase marker black 12pk,bic,gdem11-blk,bic,,bic,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1582,jaton 3dforce6200twin-lp geforce 6200 graphics card,jaton,3dforce6200twin-lp,jaton,3dforce6200twin-lp,jaton,3dforce6200twin-lp,3dforce6200twin-lp,correct,correct,correct,correct,correct,correct,correct,correct
+1586,draper high contrast grey ultimate access series e electric screen - av format 8 x 10,draper,119178,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1588,scotch bubble mailer 6 25 count,scotch,7913-25-cs,scotch,,scotch,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1592,zax 87303 pro series 3m composite audio video cable,zax,87303,zax,,zax,87303,87303,correct,correct,missed,correct,missed,correct,correct,correct
+1610,q-see qsbncomp10 antenna connector,q-see,qsbncomp10,q-see,qsbncomp10,q-see,qsbncomp10,qsbncomp10,correct,correct,correct,correct,correct,correct,correct,correct
+1617,maxell 60-min minidv tapes for camcorders 4-pack,maxell,dvm-60se / 4,maxell,60-min,maxell,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+1619,scosche dual 12v power socket,scosche,iu2ps,scosche,,scosche,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1622,coby dvd-224blk compact dvd player,coby,dvd-224blk,coby,dvd-224blk,coby,dvd-224blk,dvd-224blk,correct,correct,correct,correct,correct,correct,correct,correct
+1629,draper high contrast grey rolleramic electric screen - av format 70 x 70,draper,115164,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1635,canon 0904b001aa lucia photo cyan ink tank for image prograf ipf9000 printer,canon,0904b001aa,canon,0904b001aa,canon,0904b001aa,0904b001aa,correct,correct,correct,correct,correct,correct,correct,correct
+1655,apple ipad smart cover for ipad 2 assorted colors,apple,mc939ll/a,apple,,apple,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1681,veho vcc004muviblk black micro dv camcorder,veho,vcc004muviblk,veho,vcc004muviblk,veho,vcc004muviblk,vcc004muviblk,correct,correct,correct,correct,correct,correct,correct,correct
+1699,pendaflex cutless watershed file folders 1 3 cut top tab letter manila 100 per box,,48434,pendaflex,,pendaflex,,,extra,extra,correct_unknown,correct_unknown,correct_unknown,correct_unknown,extra,extra
+1705,marware microshell for ipad black,,602956006664,marware,,marware,,,extra,extra,correct_unknown,correct_unknown,correct_unknown,correct_unknown,extra,extra
+1731,seiko slp-35l slide label,seiko,slp-35l,seiko,slp-35l,seiko,slp-35l,slp-35l,correct,correct,correct,correct,correct,correct,correct,correct
+1734,dell series 11 black ink,dell,330-0043,dell,,dell,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1738,kodak white paper cd dvd sleeves 500 pack,kodak,70554,kodak,,kodak,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1742,scosche 1974-99 chrysler multi kit with 1 cd storage pocket,scosche,cj1278b,scosche,,scosche,1974-99,1974-99,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+1761,buffalo technology linkstation duo 1 tb 2 x 500 gb network attached storage ls-wx1 .0 tl r1,buffalo technology,lswx10tlr1,buffalo technology,ls-wx1,buffalo technology,ls-wx1 .0 tl r1,ls-wx1 .0 tl r1,correct,correct,wrong,correct,wrong,correct,correct,correct
+1777,panasonic kxfa132 film cartridge and film roll,panasonic,kxfa132,panasonic,kxfa132,panasonic,kxfa132,kxfa132,correct,correct,correct,correct,correct,correct,correct,correct
+1845,pioneer 6.5 3-way speakers 300w,pioneer,ts-a1674r,pioneer,3-way,pioneer,,,correct,correct,extra,correct_unknown,extra,correct_unknown,correct,correct
+1846,canon psc-4100 deluxe soft case compatible with sx-30 canon camera,canon,psc-4100,canon,psc-4100,canon,psc-4100,psc-4100,correct,correct,correct,correct,correct,correct,correct,correct
+1849,solo cup company plastic lids with tear tab,solo,lb3081,solo cup company,,solo cup company,,,wrong,wrong,correct_unknown,correct_unknown,correct_unknown,correct_unknown,wrong,wrong
+1878,audiovox xmp3hp headphone with built in antenna for pioneer xmp3,audiovox,xmp3hp,audiovox,xmp3hp,audiovox,xmp3hp,xmp3hp,correct,correct,correct,correct,correct,correct,correct,correct
+1932,hp 56 black inkjet cartridge c6656an,hp,c6656an,hp,c6656an,hp,c6656an,c6656an,correct,correct,correct,correct,correct,correct,correct,correct
+1936,v7 m42n01-7n 2.4 ghz wireless laser mouse with stoable nano receiver,v7,m42n01-7n,v7,m42n01-7n,v7,m42n01-7n,m42n01-7n,correct,correct,correct,correct,correct,correct,correct,correct
+1937,kingston kth-mlg4 2g 2gb ddr2 240-pin sdram server memory module,kingston,kth-mlg4 / 2g,kingston,kth-mlg4,kingston,kth-mlg4 2g,kth-mlg4 2g,correct,correct,wrong,correct,wrong,correct,correct,correct
+1952,pc treasures clickit classic mouse black,pc treasures,07667,pc treasures,,pc treasures,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+1955,post-it pop-up notes super sticky super sticky pop-up notes 3 x 3 tropical 10 90-sheet pads pack,,r33010sst,post-it,90-sheet,post-it,,,extra,extra,extra,correct_unknown,extra,correct_unknown,extra,extra
+1958,mmf industries self-adhesive currency straps,,216070c08,mmf,,mmf industries,,,extra,extra,correct_unknown,correct_unknown,correct_unknown,correct_unknown,extra,extra
+1997,d-link dgs-1005g 5-port gigabit desktop switch,d-link,dgs1005g,d-link,dgs-1005g,d-link,dgs-1005g,dgs-1005g,correct,correct,correct,correct,correct,correct,correct,correct
+2022,pc tools spyware doctor 2011 1year user 3 pcs for pc,symantec,21072828,,1year,,,,correct_unknown,correct_unknown,extra,correct_unknown,extra,correct_unknown,correct_unknown,correct_unknown
+2028,acer iconia tablet bluetooth keyboard,acer,a500k01,acer,,acer,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2037,corsair xms2 4 gb 2 x 2 gb pc2-6400 800 mhz 240-pin ddr2 dual-channel memory kit - twin2x4096-6400c5,corsair,twin2x4096-6400c5,corsair,xms2,corsair,twin2x4096-6400c5,twin2x4096-6400c5,correct,correct,wrong,correct,wrong,correct,correct,correct
+2040,skooba design skooba skin 1617 large laptop sleeve in blue microsuede with blue lining,skooba design,725-303,skooba design,,skooba design,1617,1617,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+2051,iogear 2.4 ghz multimedia keyboard black,iogear,gkm561rw4,iogear,,iogear,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2062,brother lc51c cyan inkjet cartridge for mfc-240c multi-function printer,brother,lc51c,brother,lc51c,brother,lc51c,lc51c,correct,correct,correct,correct,correct,correct,correct,correct
+2068,draper diamondscreen rear projection screen with system 400 black frame - 160 diagonal ntsc format,draper,127149,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2070,case logic kindle dx case,case logic,153344,case logic,,case logic,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2071,lexar media ljdff8gbasbna 4gb jumpdrive firefly usb 2.0 flash drive,lexar media,ljdff8gbasbna,lexar media,ljdff8gbasbna,lexar media,ljdff8gbasbna,ljdff8gbasbna,correct,correct,correct,correct,correct,correct,correct,correct
+2084,hp webcam hd 3110,hp,hp bk357aa,hp,,hp,3110,3110,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+2091,scosche fptm mirrored screen protector kit for ipod touch 4g 2pk,scosche,fptm,scosche,,scosche,,,correct,correct,missed,missed,missed,missed,correct,correct
+2100,imation 26654 swivel 8gb usb2 .0 flash drive,imation,26654,imation,usb2,imation,26654,26654,correct,correct,wrong,correct,wrong,correct,correct,correct
+2114,da-lite video spectra 1.5 advantage manual with csr - video format 84 diagonal,da-lite,85703,da-lite,,da-lite,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2135,epson s041226 very high resolution print paper,epson,s041226,epson,s041226,epson,s041226,s041226,correct,correct,correct,correct,correct,correct,correct,correct
+2149,kodak easyshare m552 dark pink 14mp digital camera w 5x optical zoom 2.7 lcd display w 50 bonus prints,kodak,m552pink,kodak,m552,kodak,easyshare m552,easyshare m552,correct,correct,extra,extra,extra,extra,correct,correct
+2155,ape case ac252 tri-fold digital camera case passport travel wallet,ape case,ac252,ape case,ac252,ape case,ac252,ac252,correct,correct,correct,correct,correct,correct,correct,correct
+2183,hp c8560a drum unit,hp,c8563a,hp,c8560a,hp,c8560a,c8560a,correct,correct,extra,extra,extra,extra,correct,correct
+2252,3m o-cel-o sponge with 3m stayfresh technology 4pk,3m,7274t,3m,,3m,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2274,brother tc20 laminated tape cartridge,brother,tc20,brother,tc20,brother,,,correct,correct,correct,missed,correct,missed,correct,correct
+2280,draper matte white ultimate access series e electric screen - ntsc 15 diagonal,draper,119019,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2291,westinghouse 32 class lcd 1080p 60hz hdtv vr-3225,vizio,vr-3225,westinghouse,1080p,westinghouse,vr-3225,vr-3225,extra,extra,wrong,correct,wrong,correct,extra,extra
+2292,hp c5055a hp90 print head cleaner cyan,hp,c5055a,hp,c5055a,hp,c5055a,c5055a,correct,correct,correct,correct,correct,correct,correct,correct
+2336,kimberly-clark professional scott hard white towels 12 ct,kimberly-clark professional,02068,kimberly-clark professional,,kimberly-clark professional,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2337,edge tech diskgo 500gb external superspeed usb 3.0 hard drive,edge tech,pe227821,edge tech,,edge tech,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2361,da-lite da-glas standard rear projection screen - 50 x 50 av format,da-lite,27628,da-lite,,da-lite,da-glas,da-glas,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+2367,tandberg data 5678-2 slr100 cleaning cartridge,tandberg,5678-2,tandberg,slr100,tandberg data,5678-2 slr100,5678-2 slr100,correct,wrong,wrong,wrong,wrong,wrong,correct,wrong
+2373,magellan triton carrying case for 200 300 400 500,magellan,930-0023-001,magellan,,magellan,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2376,vistablet 98-905w10050-000 mini graphics tablet,vistablet,98-905w10050-000,vistablet,98-905w10050-000,vistablet,98-905w10050-000,98-905w10050-000,correct,correct,correct,correct,correct,correct,correct,correct
+2379,axis gk-013 107-key ps 2 keyboard black,axis,gk-013,axis,gk-013,axis,gk-013,gk-013,correct,correct,correct,correct,correct,correct,correct,correct
+2382,draper hidef grey access series v electric screen - ntsc 150 diagonal,draper,102309,draper,,draper,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2395,casio exilim ex-zs10 14.1 mp digital camera blue w 5x optical zoom 2.7 lcd display,casio,ex-zs10be,casio,ex-zs10,casio,ex-zs10,ex-zs10,correct,correct,extra,extra,extra,extra,correct,correct
+2396,crown super-soaker polypropylene wiper mat with gripper bottom 45 x 67 charcoal,crown,ssr046ch,crown,,crown,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2414,trendnet tu2-700 7-port high speed usb hub w power adapter,trendnet,tu2-700,trendnet,tu2-700,trendnet,tu2-700,tu2-700,correct,correct,correct,correct,correct,correct,correct,correct
+2427,evga geforce gtx460 1gb superclock,evga,01gp31373ar,evga,gtx460,evga,gtx460,gtx460,correct,correct,extra,extra,extra,extra,correct,correct
+2450,hp q1426a universal high gloss photo paper,hp,q1426a,hp,q1426a,hp,q1426a,q1426a,correct,correct,correct,correct,correct,correct,correct,correct
+2466,adobe software web premium cs5 .5 mac,adobe,adbcd21896mcae,adobe software,,adobe,,,wrong,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,wrong,correct
+2469,hon 500 series two-drawer lateral file black,hon,572lp,hon,,hon,500 series,500 series,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+2478,mace security easy watch hidden camera in pir motion detector housing,mace security,ewc-pir-rj11,mace security,,mace,,,correct,wrong,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,wrong
+2488,rca cassette adapter,rca,ah760r,rca,,rca,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct
+2501,3m laptop lcd privacy computer filter pf14 .0 w,3m,pf14 .0 w,3m,pf14,3m,pf14 .0 w,pf14 .0 w,correct,correct,wrong,correct,wrong,correct,correct,correct
+2502,svat twr301-gx012 digital wireless dvr security system with receiver sd card recording and long range night vision cameras,svat electronics,twr301-gx012,svat,twr301-gx012,svat,twr301-gx012,twr301-gx012,extra,extra,correct,correct,correct,correct,extra,extra
+2504,da-lite da-glas deluxe rear projection screen - 40 1 4 x 53 3 4 video format,da-lite,27655,da-lite,,da-lite,da-glas deluxe,da-glas deluxe,correct,correct,correct_unknown,extra,correct_unknown,extra,correct,correct
+2519,buffalo network usb print server lpv3-u2 - print server - hi-speed usb - en fast en - 10base-t 100base-tx,buffalo technology,lpv3-u2,buffalo,lpv3-u2,buffalo,lpv3-u2,lpv3-u2,extra,extra,correct,correct,correct,correct,extra,extra
+2522,v7 m30p20-7n standard ps 2 optical mouse,v7,m30p20-7n,v7,m30p20-7n,v7,m30p20-7n,m30p20-7n,correct,correct,correct,correct,correct,correct,correct,correct
+2523,apc line-r 1200va line conditioner with automatic voltage regulator le1200,apc,le1200,apc,1200va,apc,le1200,le1200,correct,correct,wrong,correct,wrong,correct,correct,correct
+2544,crown mat-a-dor entrance antifatigue rubber mat 24 x 32 black,crown,masr42bk,crown,,crown,,,correct,correct,correct_unknown,correct_unknown,correct_unknown,correct_unknown,correct,correct

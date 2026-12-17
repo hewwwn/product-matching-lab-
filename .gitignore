@@ -3,3 +3,4 @@ data/
 !results/test_lr_prob.npy
 __pycache__/
 results/embed.log
+results/extract_all.log

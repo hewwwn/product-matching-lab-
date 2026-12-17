@@ -1,0 +1,111 @@
+field,id,method,pred,verdict,reason
+brand,163,llm,cp technologies,correct,cp technologies is the full form of the label cp tech
+brand,602,llm,elmer s,correct,label empty; elmer's is the brand
+brand,721,llm,peerless paramount,wrong,product line 'paramount' appended to brand
+brand,1093,llm,crown clean,wrong,product line 'clean step' partly appended to brand
+brand,1150,llm,webster s,ambiguous,sub-brand webster's vs label franklin
+brand,1462,llm,mmf industries,correct,label empty; mmf industries is the brand
+brand,1699,llm,pendaflex,correct,label empty; pendaflex is the brand
+brand,1705,llm,marware,correct,label empty; marware is the brand
+brand,1849,llm,solo cup company,correct,solo cup company vs label solo
+brand,1955,llm,post-it,correct,label empty; post-it is the brand
+brand,1958,llm,mmf industries,correct,label empty; mmf industries is the brand
+brand,2291,llm,westinghouse,correct,title says westinghouse; label says vizio
+brand,2367,llm,tandberg data,correct,tandberg data vs label tandberg
+brand,2478,llm,mace,wrong,returned 'mace' instead of 'mace security'
+brand,2502,llm,svat,correct,svat vs label svat electronics
+brand,2519,llm,buffalo,correct,buffalo vs label buffalo technology
+model,95,llm,ce505xd,correct,label includes brand prefix 'hp'
+model,167,llm,mdrex57lp,correct,label adds colour suffix '/blk'
+model,248,llm,lachesis,wrong,product name 'lachesis' taken as model number
+model,382,llm,ex-zs5,correct,label empty; ex-zs5 is the model number
+model,417,llm,da-plex,wrong,product line 'da-plex' taken as model number
+model,429,llm,studio edition ii,wrong,product line 'studio edition ii' taken as model number
+model,549,llm,30r5149,correct,title has 30r5149; label is reseller sku peibm30r5149
+model,669,llm,tactic3d alpha,wrong,product name 'tactic3d alpha' taken as model number
+model,683,llm,coolpix s70,ambiguous,coolpix s70 vs label 's70 brown'
+model,997,llm,ivisa 50,ambiguous,ivisa 50 vs label 'ivisa 50 light'
+model,1056,llm,gl2030,correct,gl2030 is the model; label is a part number
+model,1086,llm,fpz-600,wrong,compatible device fpz-600 taken as model number
+model,1158,llm,m1300,correct,m1300 is the model; label is a catalog number
+model,1187,llm,dsc-h70,correct,label adds bundle suffix '/bbdl'
+model,1251,llm,radeon hd 5450,wrong,gpu chip name taken as card model number
+model,1355,llm,vortex plus,wrong,product name 'vortex plus' taken as model number
+model,1742,llm,1974-99,wrong,vehicle year range taken as model number
+model,2040,llm,1617,wrong,size '1617' taken as model number
+model,2084,llm,3110,ambiguous,'3110' is part of product name hd 3110; label is part number
+model,2149,llm,easyshare m552,correct,m552 is the model; label adds colour 'pink'
+model,2183,llm,c8560a,correct,title says c8560a; label says c8563a
+model,2361,llm,da-glas,wrong,product line 'da-glas' taken as model number
+model,2367,llm,5678-2 slr100,wrong,appended 'slr100' to model number
+model,2395,llm,ex-zs10,correct,label adds colour code 'be'
+model,2427,llm,gtx460,wrong,gpu chip name taken as card model number
+model,2469,llm,500 series,wrong,product series '500 series' taken as model number
+model,2504,llm,da-glas deluxe,wrong,product line 'da-glas deluxe' taken as model number
+brand,687,llm,startech.com,correct,label uses short form 'startech'
+brand,712,llm,startech.com,correct,label uses short form 'startech'
+brand,947,llm,startech.com,correct,label uses short form 'startech'
+brand,1486,llm,startech.com,correct,label uses short form 'startech'
+model,386,llm,19slv411u,correct,label omits region suffix 'u'
+model,1937,llm,kth-mlg4 2g,correct,label 'kth-mlg4/2g' differs only in separator
+brand,436,rule,sparkle,wrong,brand is 'sparkle power'; truncated
+brand,687,rule,startech.com,correct,label uses short form
+brand,712,rule,startech.com,correct,label uses short form
+brand,947,rule,startech.com,correct,label uses short form
+brand,1486,rule,startech.com,correct,label uses short form
+brand,1150,rule,webster,ambiguous,sub-brand webster's vs label franklin
+brand,1462,rule,mmf,wrong,brand is 'mmf industries'; truncated
+brand,1958,rule,mmf,wrong,brand is 'mmf industries'; truncated
+brand,1699,rule,pendaflex,correct,label empty
+brand,1705,rule,marware,correct,label empty
+brand,1955,rule,post-it,correct,label empty
+brand,1849,rule,solo cup company,correct,label uses 'solo'
+brand,2291,rule,westinghouse,correct,label says vizio; title says westinghouse
+brand,2466,rule,adobe software,wrong,'software' is not part of the brand
+brand,2502,rule,svat,correct,label 'svat electronics'
+brand,2519,rule,buffalo,correct,label 'buffalo technology'
+model,2,rule,rg-59,wrong,cable type
+model,33,rule,72-in-one,wrong,product name
+model,87,rule,1080p,wrong,resolution
+model,95,rule,ce505xd,correct,label adds brand prefix
+model,167,rule,mdrex57lp,correct,label adds colour suffix
+model,180,rule,50-pack,wrong,pack count
+model,305,rule,cat5e,wrong,cable category
+model,382,rule,ex-zs5,correct,label empty
+model,386,rule,19slv411u,correct,label omits region suffix
+model,549,rule,2x1gb,wrong,memory configuration
+model,602,rule,25-carton,wrong,pack count
+model,669,rule,tactic3d,wrong,product name
+model,679,rule,6-outlet,wrong,outlet count
+model,805,rule,256-bit,wrong,encryption spec
+model,991,rule,5-tab,wrong,tab count
+model,1045,rule,cat5,wrong,cable category
+model,1056,rule,gl2030,correct,model; label is part number
+model,1086,rule,fpz-600,wrong,compatible device
+model,1093,rule,60-sheet,wrong,sheet count
+model,1158,rule,m1300,correct,model; label is catalog number
+model,1172,rule,10-pack,wrong,pack count
+model,1187,rule,dsc-h70,correct,label adds bundle suffix
+model,1231,rule,1080p,wrong,resolution
+model,1251,rule,ddr3,wrong,memory type
+model,1413,rule,m305,correct,model name; label is part number 910-002463
+model,1443,rule,n150,wrong,wireless standard
+model,1446,rule,1-dozen,wrong,pack count
+model,1466,rule,p1000,wrong,compatible device
+model,1486,rule,pci1394,wrong,truncated; model is pci1394_4
+model,1617,rule,60-min,wrong,tape length
+model,1761,rule,ls-wx1,wrong,truncated; model is ls-wx1.0tl-r1
+model,1845,rule,3-way,wrong,speaker type
+model,1937,rule,kth-mlg4,ambiguous,capacity suffix 2g missing
+model,1955,rule,90-sheet,wrong,sheet count
+model,2022,rule,1year,wrong,licence term
+model,2037,rule,xms2,wrong,product line
+model,2100,rule,usb2,wrong,interface
+model,2149,rule,m552,correct,label adds colour
+model,2183,rule,c8560a,correct,label differs from title
+model,2291,rule,1080p,wrong,resolution
+model,2367,rule,slr100,wrong,compatible drive; model is 5678-2
+model,2395,rule,ex-zs10,correct,label adds colour code
+model,2427,rule,gtx460,wrong,gpu chip
+model,2501,rule,pf14,wrong,truncated; model is pf14.0w
+model,2523,rule,1200va,wrong,capacity; model is le1200

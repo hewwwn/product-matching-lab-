@@ -7,5 +7,7 @@ def ask(A, B, pair):
     l, r, _ = pair
     return llm.call(SYS, f"Record A (Walmart)\n{fmt(A[l])}\n\nRecord B (Amazon)\n{fmt(B[r])}", "match")
 def verdict(d):
-    try: return bool(json.loads(d["out"])["same"])
+    """True only for a JSON boolean true. A string such as "false", a missing key or invalid JSON counts as 'not same'."""
+    try: v = json.loads(d["out"]).get("same")
     except Exception: return False
+    return v is True

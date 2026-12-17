@@ -31,46 +31,28 @@ def rule(title):
              and not re.fullmatch(r"\d+(gb|tb|mb|mp|in|w|v|ft|mm|hz|ct|pk|oz|ghz|mah|x\d+)", n(tok))]
     return brand, (codes[0] if codes else None)
 
-SYS = """You extract product attributes from a retail product title.
-Return JSON: {"brand": {"value": str|null, "evidence": str|null}, "model_number": {"value": str|null, "evidence": str|null}}
-Rules:
-- brand: the manufacturer or brand name as written in the title.
-- model_number: the manufacturer's model / part number (e.g. 'mp2800blk', '27590'). Not sizes, capacities, counts, or compatible-device names (e.g. 'ipad 2', 'galaxy tab p1000' are NOT the product's model number).
-- evidence must be copied verbatim from the title and contain the value.
-- If the title does not contain the attribute, return null for both value and evidence. Do not guess."""
+import extract_lib as X
 def run_llm(i):
-    return llm.call(SYS, "Title: " + A[i]["title"], "extract")
+    return X.ask(A[i]["title"])
 with ThreadPoolExecutor(8) as ex: outs = list(ex.map(run_llm, S))
+checked = X.checked
 
-def checked(field, o, title):
-    """Return (value, status) after evidence span check."""
-    try: d = json.loads(o["out"]).get(field) or {}
-    except Exception: return None, "parse_error"
-    v, ev = d.get("value"), d.get("evidence")
-    if not v: return None, "null"
-    if not ev or n(ev) not in n(title) or n(v) not in n(ev): return None, "span_rejected"
-    return v, "ok"
-
-def score(pred, gold, title):
-    """outcome per item: correct / wrong / missed / correct_unknown / extra"""
-    extractable = bool(gold) and in_title(gold, title)
-    if extractable:
-        if pred is None: return "missed"
-        return "correct" if n(pred) == n(gold) or (n(gold) in n(pred) and len(n(pred)) - len(n(gold)) <= 3) else "wrong"
-    return "correct_unknown" if pred is None else "extra"
+score = X.score
 
 rows, span_stat = [], {"brand": {}, "model_number": {}}
 for i, o in zip(S, outs):
     r = A[i]; t = r["title"]; rb, rm = rule(t)
     lb, sb = checked("brand", o, t); lm, sm = checked("model_number", o, t)
-    raw = json.loads(o["out"])
+    raw = X.parse(o) or {}
     span_stat["brand"][sb] = span_stat["brand"].get(sb, 0) + 1
     span_stat["model_number"][sm] = span_stat["model_number"].get(sm, 0) + 1
     rows.append(dict(id=i, title=t, gold_brand=r["brand"], gold_model=r["modelno"],
         rule_brand=rb, rule_model=rm, llm_brand=lb, llm_model=lm,
         llm_model_raw=(raw.get("model_number") or {}).get("value"),
         o_rule_brand=score(rb, r["brand"], t), o_llm_brand=score(lb, r["brand"], t),
-        o_rule_model=score(rm, r["modelno"], t), o_llm_model=score(lm, r["modelno"], t)))
+        o_rule_model=score(rm, r["modelno"], t), o_llm_model=score(lm, r["modelno"], t),
+        s_rule_model=score(rm, r["modelno"], t, True), s_llm_model=score(lm, r["modelno"], t, True),
+        s_rule_brand=score(rb, r["brand"], t, True), s_llm_brand=score(lb, r["brand"], t, True)))
 
 def summary(key):
     c = {}
@@ -78,7 +60,9 @@ def summary(key):
     corr, wrong, miss, extra = c.get("correct", 0), c.get("wrong", 0), c.get("missed", 0), c.get("extra", 0)
     pred = corr + wrong + extra
     return dict(counts=c, precision=round(corr / pred, 3) if pred else None, recall=round(corr / (corr + wrong + miss), 3))
-res = {k: summary(k) for k in ["o_rule_brand", "o_llm_brand", "o_rule_model", "o_llm_model"]}
+res = {k: summary(k) for k in ["o_rule_brand", "o_llm_brand", "o_rule_model", "o_llm_model",
+                                "s_rule_brand", "s_llm_brand", "s_rule_model", "s_llm_model"]}
+res["note"] = "o_* = relaxed match (label + up to 3 extra chars), s_* = strict normalised exact match; labels are the original columns"
 i_tok, o_tok, usd = llm.cost(outs)
 lat = sorted(o["sec"] for o in outs)
 res["n"] = len(S); res["span_check"] = span_stat

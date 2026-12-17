@@ -43,15 +43,60 @@
   "precision": 0.773,
   "recall": 0.92
  },
+ "s_rule_brand": {
+  "counts": {
+   "correct": 180,
+   "missed": 2,
+   "wrong": 7,
+   "correct_unknown": 2,
+   "extra": 9
+  },
+  "precision": 0.918,
+  "recall": 0.952
+ },
+ "s_llm_brand": {
+  "counts": {
+   "missed": 3,
+   "correct": 176,
+   "wrong": 10,
+   "extra": 10,
+   "correct_unknown": 1
+  },
+  "precision": 0.898,
+  "recall": 0.931
+ },
+ "s_rule_model": {
+  "counts": {
+   "extra": 30,
+   "correct": 68,
+   "correct_unknown": 70,
+   "wrong": 15,
+   "missed": 17
+  },
+  "precision": 0.602,
+  "recall": 0.68
+ },
+ "s_llm_model": {
+  "counts": {
+   "correct_unknown": 78,
+   "correct": 91,
+   "wrong": 6,
+   "extra": 22,
+   "missed": 3
+  },
+  "precision": 0.765,
+  "recall": 0.91
+ },
+ "note": "o_* = relaxed match (label + up to 3 extra chars), s_* = strict normalised exact match; labels are the original columns",
  "n": 200,
  "span_check": {
   "brand": {
    "null": 4,
-   "ok": 196
+   "ok_verbatim": 196
   },
   "model_number": {
    "null": 81,
-   "ok": 119
+   "ok_verbatim": 119
   }
  },
  "llm": {

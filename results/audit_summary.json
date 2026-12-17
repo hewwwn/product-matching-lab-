@@ -1,0 +1,34 @@
+{
+ "rule_brand": {
+  "emitted": 196,
+  "correct": 191,
+  "wrong": 4,
+  "ambiguous": 1,
+  "precision_ambiguous_as_wrong": 0.974,
+  "precision_ambiguous_excluded": 0.979
+ },
+ "llm_brand": {
+  "emitted": 196,
+  "correct": 192,
+  "wrong": 3,
+  "ambiguous": 1,
+  "precision_ambiguous_as_wrong": 0.98,
+  "precision_ambiguous_excluded": 0.985
+ },
+ "rule_model": {
+  "emitted": 113,
+  "correct": 79,
+  "wrong": 33,
+  "ambiguous": 1,
+  "precision_ambiguous_as_wrong": 0.699,
+  "precision_ambiguous_excluded": 0.705
+ },
+ "llm_model": {
+  "emitted": 119,
+  "correct": 102,
+  "wrong": 14,
+  "ambiguous": 3,
+  "precision_ambiguous_as_wrong": 0.857,
+  "precision_ambiguous_excluded": 0.879
+ }
+}
